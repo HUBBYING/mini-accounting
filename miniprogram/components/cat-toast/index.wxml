@@ -1,0 +1,7 @@
+<!-- 猫咪提示弹窗组件 -->
+<view wx:if="{{show}}" class="cat-toast-overlay fade-in">
+  <view class="cat-toast-card {{type}}">
+    <image class="toast-mascot" src="/images/mascot/{{type === 'success' ? 'happy' : type === 'error' ? 'worried' : 'thinking'}}.png" mode="aspectFit"></image>
+    <text class="toast-message">{{message}}</text>
+  </view>
+</view>

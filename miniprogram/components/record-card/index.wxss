@@ -1,0 +1,10 @@
+.record-card { display: flex; align-items: center; justify-content: space-between; padding: var(--spacing-md); margin-bottom: var(--spacing-sm); }
+.record-left { display: flex; align-items: center; gap: var(--spacing-sm); flex: 1; min-width: 0; }
+.category-icon-box { width: 72rpx; height: 72rpx; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.cat-icon-img { width: 44rpx; height: 44rpx; }
+.record-info { display: flex; flex-direction: column; min-width: 0; }
+.record-category { font-size: var(--font-md); font-weight: 500; color: var(--color-text-primary); }
+.record-note, .record-desc { font-size: var(--font-sm); color: var(--color-text-hint); margin-top: 2rpx; }
+.record-right { text-align: right; }
+.record-amount { font-size: var(--font-lg); font-weight: 700; color: var(--color-text-primary); }
+.record-time { font-size: var(--font-xs); color: var(--color-text-hint); display: block; margin-top: 2rpx; }

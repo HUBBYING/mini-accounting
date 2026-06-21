@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "消费流水",
+  "usingComponents": {
+    "record-card": "/components/record-card/index",
+    "category-icon": "/components/category-icon/index",
+    "cat-loading": "/components/cat-loading/index",
+    "cat-toast": "/components/cat-toast/index",
+    "date-picker": "/components/date-picker/index"
+  },
+  "disableScroll": false
+}

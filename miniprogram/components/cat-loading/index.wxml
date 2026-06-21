@@ -1,0 +1,19 @@
+<!-- 猫咪加载动画组件 -->
+<view class="cat-loading-wrapper">
+  <view class="loading-animation">
+    <!-- 猫爪踩奶 -->
+    <view wx:if="{{type === 'paw'}}" class="paw-container">
+      <image class="paw paw-left" src="/images/decorations/paw-print.png" mode="aspectFit"></image>
+      <image class="paw paw-right delay-200" src="/images/decorations/paw-print.png" mode="aspectFit"></image>
+    </view>
+    <!-- 猫尾摇摆 -->
+    <view wx:if="{{type === 'tail'}}" class="tail-container">
+      <view class="cat-tail"></view>
+    </view>
+    <!-- 猫咪走路 -->
+    <view wx:if="{{type === 'walking'}}" class="walking-container">
+      <image class="walking-cat" src="/images/mascot/happy.png" mode="aspectFit"></image>
+    </view>
+  </view>
+  <text class="loading-text">{{text}}</text>
+</view>

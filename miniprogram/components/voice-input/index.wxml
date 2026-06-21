@@ -1,0 +1,26 @@
+<!-- 语音输入按钮组件 -->
+<view class="voice-input-wrapper">
+  <!-- 录音中状态 -->
+  <view wx:if="{{isRecording}}" class="recording-container">
+    <view class="recording-ring">
+      <view class="ripple ripple-1"></view>
+      <view class="ripple ripple-2"></view>
+      <view class="ripple ripple-3"></view>
+      <view class="record-btn recording">
+        <image class="record-icon" src="/images/common/voice-recording.png" mode="aspectFit"></image>
+      </view>
+    </view>
+    <text class="recording-text">喵~正在听...{{duration}}s</text>
+  </view>
+
+  <!-- 待机状态 -->
+  <view wx:else class="voice-btn"
+    bindtouchstart="onTouchStart"
+    bindtouchend="onTouchEnd"
+    bindtouchcancel="onTouchEnd"
+    hover-class="voice-btn-hover"
+  >
+    <image class="voice-icon" src="/images/common/voice-record.png" mode="aspectFit"></image>
+    <text class="voice-label">按住说话</text>
+  </view>
+</view>

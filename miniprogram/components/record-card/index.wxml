@@ -1,0 +1,17 @@
+<!-- 消费记录卡片组件 -->
+<view class="record-card card" bindtap="onTap" bindlongpress="onLongPress">
+  <view class="record-left">
+    <view class="category-icon-box" style="background: {{categoryColor}};">
+      <image class="cat-icon-img" src="/images/categories/{{categoryIcon || 'other'}}.png" mode="aspectFit"></image>
+    </view>
+    <view class="record-info">
+      <text class="record-category">{{record.category || '其他'}}</text>
+      <text wx:if="{{record.note}}" class="record-note text-ellipsis">{{record.note}}</text>
+      <text wx:if="{{!record.note && record.description}}" class="record-desc text-ellipsis">{{record.description}}</text>
+    </view>
+  </view>
+  <view class="record-right">
+    <text class="record-amount">-¥{{record.amount || 0}}</text>
+    <text wx:if="{{showDate}}" class="record-time">{{record.recordTime || record.recordDate || ''}}</text>
+  </view>
+</view>

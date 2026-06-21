@@ -1,0 +1,58 @@
+<!-- 猫咪对话气泡组件 -->
+<view class="cat-bubble-wrapper">
+  <!-- 猫耳朵装饰 -->
+  <view wx:if="{{type === 'cat'}}" class="cat-ears">
+    <view class="cat-ear ear-left"></view>
+    <view class="cat-ear ear-right"></view>
+  </view>
+
+  <!-- 气泡内容 -->
+  <view class="bubble-body {{type === 'cat' ? 'bubble-cat' : 'bubble-user'}}">
+    <!-- 正常文本消息 -->
+    <view wx:if="{{status === 'normal' || status === 'error' || status === 'cancelled'}}" class="bubble-text">
+      <text>{{content}}</text>
+    </view>
+
+    <!-- 确认卡片（解析中的记录） -->
+    <view wx:if="{{status === 'confirming' || status === 'confirmed'}}" class="confirm-card">
+      <!-- 分类标签 -->
+      <view class="confirm-header">
+        <view class="category-tag" style="background: {{categoryColor}};">
+          <image class="category-icon-sm" src="/images/categories/{{categoryIcon || 'other'}}.png" mode="aspectFit"></image>
+          <text>{{parsedData.category || '其他'}}</text>
+        </view>
+        <text class="confirm-date">{{parsedData.date || ''}}</text>
+      </view>
+
+      <!-- 金额 -->
+      <view class="confirm-amount">
+        <text class="amount-symbol">¥</text>
+        <text class="amount-value">{{parsedData.amount || 0}}</text>
+      </view>
+
+      <!-- 描述和备注 -->
+      <view wx:if="{{parsedData.description || parsedData.note}}" class="confirm-detail">
+        <text wx:if="{{parsedData.description}}">{{parsedData.description}}</text>
+        <text wx:if="{{parsedData.note}}" class="confirm-note">备注：{{parsedData.note}}</text>
+      </view>
+
+      <!-- 操作按钮 -->
+      <view wx:if="{{status === 'confirming'}}" class="confirm-actions">
+        <view class="action-btn btn-cancel" bindtap="onCancel">
+          <text>取消</text>
+        </view>
+        <view class="action-btn btn-edit" bindtap="onEdit">
+          <text>修改</text>
+        </view>
+        <view class="action-btn btn-confirm" bindtap="onConfirm">
+          <text class="paw-stretch">🐾 确认</text>
+        </view>
+      </view>
+
+      <!-- 已确认状态 -->
+      <view wx:if="{{status === 'confirmed'}}" class="confirmed-mark">
+        <text>✅ 已记账</text>
+      </view>
+    </view>
+  </view>
+</view>

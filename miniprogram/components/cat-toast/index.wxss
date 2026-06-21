@@ -1,0 +1,16 @@
+.cat-toast-overlay {
+  position: fixed; top: 20%; left: 50%; transform: translateX(-50%);
+  z-index: 9999; pointer-events: none;
+}
+.cat-toast-card {
+  display: flex; align-items: center; gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg); border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  background: var(--color-bg-card);
+}
+.cat-toast-card.success { border: 2rpx solid var(--color-success); }
+.cat-toast-card.error { border: 2rpx solid var(--color-danger); }
+.cat-toast-card.warning { border: 2rpx solid var(--color-warning); }
+.cat-toast-card.info { border: 2rpx solid var(--color-primary); }
+.toast-mascot { width: 48rpx; height: 48rpx; }
+.toast-message { font-size: var(--font-sm); color: var(--color-text-primary); max-width: 500rpx; }

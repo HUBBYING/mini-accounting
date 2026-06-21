@@ -1,0 +1,12 @@
+.cat-mascot-wrapper { display: flex; flex-direction: column; align-items: center; position: relative; }
+.cat-mascot-wrapper.sm .mascot-img { width: 60rpx; height: 60rpx; }
+.cat-mascot-wrapper.md .mascot-img { width: 100rpx; height: 100rpx; }
+.cat-mascot-wrapper.lg .mascot-img { width: 150rpx; height: 150rpx; }
+.mascot-animated { animation: paw-bounce 1.5s ease-in-out infinite; }
+.mascot-speech-bubble {
+  position: absolute; top: -50rpx; left: 50%; transform: translateX(-50%);
+  background: var(--color-bg-card); border: 1rpx solid var(--color-divider);
+  border-radius: var(--radius-md); padding: 4rpx 12rpx;
+  font-size: var(--font-xs); color: var(--color-text-secondary);
+  white-space: nowrap; box-shadow: var(--shadow-sm);
+}

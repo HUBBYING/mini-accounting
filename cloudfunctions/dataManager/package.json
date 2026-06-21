@@ -1,0 +1,9 @@
+{
+  "name": "dataManager",
+  "version": "1.0.0",
+  "description": "咪来记账 - 数据管理云函数",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.4.0"
+  }
+}

@@ -1,0 +1,11 @@
+<!-- 猫咪吉祥物组件 -->
+<view class="cat-mascot-wrapper {{size}}">
+  <image
+    class="mascot-img {{animated ? 'mascot-animated' : ''}}"
+    src="/images/mascot/{{expression}}.png"
+    mode="aspectFit"
+  ></image>
+  <view wx:if="{{message}}" class="mascot-speech-bubble">
+    <text>{{message}}</text>
+  </view>
+</view>

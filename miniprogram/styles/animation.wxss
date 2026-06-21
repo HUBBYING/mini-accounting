@@ -1,0 +1,167 @@
+/**
+ * 咪来记账 - 猫咪动画关键帧
+ */
+
+/* ===== 猫爪踩奶 ===== */
+@keyframes paw-bounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  25% { transform: translateY(-10rpx) scale(1.1); }
+  50% { transform: translateY(0) scale(1); }
+  75% { transform: translateY(-6rpx) scale(1.05); }
+}
+
+.paw-bounce {
+  animation: paw-bounce 0.6s ease-in-out infinite;
+}
+
+/* ===== 猫尾摇摆 ===== */
+@keyframes tail-wag {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
+
+.tail-wag {
+  animation: tail-wag 0.8s ease-in-out infinite;
+}
+
+/* ===== 猫咪走路 ===== */
+@keyframes cat-walk {
+  0% { transform: translateX(-20rpx); opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { transform: translateX(20rpx); opacity: 0; }
+}
+
+.cat-walk {
+  animation: cat-walk 2s ease-in-out infinite;
+}
+
+/* ===== 猫耳朵抖动 ===== */
+@keyframes ear-wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+}
+
+.ear-wiggle {
+  animation: ear-wiggle 0.3s ease-in-out infinite;
+}
+
+/* ===== 向上浮动消失 ===== */
+@keyframes float-up {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-80rpx); opacity: 0; }
+}
+
+.float-up {
+  animation: float-up 1s ease-out forwards;
+}
+
+/* ===== 从右滑入 ===== */
+@keyframes slide-in-right {
+  0% { transform: translateX(100%); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+.slide-in-right {
+  animation: slide-in-right 0.3s ease-out forwards;
+}
+
+/* ===== 从下淡入 ===== */
+@keyframes fade-in-up {
+  0% { transform: translateY(30rpx); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.fade-in-up {
+  animation: fade-in-up 0.4s ease-out forwards;
+}
+
+/* ===== 淡入 ===== */
+@keyframes fade-in {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.fade-in {
+  animation: fade-in 0.3s ease-out forwards;
+}
+
+/* ===== 心跳缩放 ===== */
+@keyframes heart-beat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.15); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.1); }
+}
+
+.heart-beat {
+  animation: heart-beat 1s ease-in-out infinite;
+}
+
+/* ===== 猫爪伸展（确认按钮） ===== */
+@keyframes paw-stretch {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.paw-stretch {
+  animation: paw-stretch 0.4s ease-out;
+}
+
+/* ===== 摇晃（错误/警告） ===== */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-10rpx); }
+  40% { transform: translateX(10rpx); }
+  60% { transform: translateX(-10rpx); }
+  80% { transform: translateX(10rpx); }
+}
+
+.shake {
+  animation: shake 0.5s ease-out;
+}
+
+/* ===== 声波纹涟漪（录音中） ===== */
+@keyframes ripple {
+  0% { transform: scale(0.5); opacity: 0.8; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+.ripple {
+  animation: ripple 1s ease-out infinite;
+}
+
+/* ===== 金币旋转（升级） ===== */
+@keyframes coin-spin {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+
+.coin-spin {
+  animation: coin-spin 1.5s ease-in-out infinite;
+}
+
+/* ===== 页面转场 ===== */
+@keyframes page-slide-in {
+  0% { transform: translateX(30%); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+.page-enter {
+  animation: page-slide-in 0.3s ease-out;
+}
+
+/* ===== 交互动效 ===== */
+.tap-active:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+
+/* ===== 延迟动画工具类 ===== */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }

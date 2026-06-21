@@ -1,0 +1,44 @@
+<!-- 流水页面 -->
+<view class="records-page">
+  <date-picker defaultPeriod="day" bind:change="onPeriodChange"></date-picker>
+
+  <!-- 分类筛选 -->
+  <scroll-view class="filter-scroll" scroll-x show-scrollbar="{{false}}">
+    <view class="filter-tags">
+      <view class="filter-tag {{selectedCategory === '全部' ? 'active' : ''}}" bindtap="onFilterAll"><text>全部</text></view>
+      <view wx:for="{{categories}}" wx:key="name" class="filter-tag {{selectedCategory === item.name ? 'active' : ''}}" bindtap="onFilterChange" data-cat="{{item.name}}">
+        <text>{{item.name}}</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 当日汇总 -->
+  <view wx:if="{{dayTotal > 0}}" class="day-summary flex-between">
+    <text class="summary-label">当日支出</text>
+    <text class="summary-amount">¥{{dayTotal}}</text>
+  </view>
+
+  <!-- 记录列表 -->
+  <scroll-view class="records-scroll" scroll-y bindscrolltolower="onLoadMore">
+    <view wx:if="{{records.length > 0}}">
+      <record-card wx:for="{{records}}" wx:key="_id" record="{{item}}" bind:tap="onRecordTap"></record-card>
+    </view>
+
+    <!-- 空状态 -->
+    <view wx:if="{{records.length === 0 && !isLoading}}" class="empty-state">
+      <image class="empty-img" src="/images/decorations/empty-state.png" mode="aspectFit"></image>
+      <text class="empty-text">今天还没有消费记录喵~</text>
+      <navigator url="/pages/accounting/index" class="empty-btn">🐾 去记账</navigator>
+    </view>
+
+    <view wx:if="{{isLoading}}" class="loading-more">
+      <cat-loading type="paw" text="喵~加载中..."></cat-loading>
+    </view>
+    <view wx:if="{{!hasMore && records.length > 0}}" class="no-more"><text>— 没有更多了喵 —</text></view>
+  </scroll-view>
+
+  <!-- 悬浮记账按钮 -->
+  <navigator url="/pages/accounting/index" class="fab-add">
+    <text class="fab-icon">🐾+</text>
+  </navigator>
+</view>

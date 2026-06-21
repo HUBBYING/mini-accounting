@@ -1,0 +1,6 @@
+<view class="chart-line-wrap" style="height: {{height}}rpx;">
+  <view class="chart-title">{{title}}</view>
+  <view class="line-chart-area">
+    <canvas type="2d" id="lineCanvas" class="line-canvas"></canvas>
+  </view>
+</view>

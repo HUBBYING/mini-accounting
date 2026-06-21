@@ -1,0 +1,11 @@
+.budget-progress-wrap { padding: var(--spacing-md); background: var(--color-bg-card); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+.budget-header { margin-bottom: var(--spacing-sm); }
+.budget-label { font-size: var(--font-sm); color: var(--color-primary); font-weight: 500; }
+.budget-amount { font-size: var(--font-sm); color: var(--color-text-secondary); }
+.progress-track { height: 16rpx; border-radius: 8rpx; background: var(--color-divider); position: relative; margin-bottom: var(--spacing-xs); overflow: visible; }
+.progress-fill { height: 100%; border-radius: 8rpx; transition: width 0.5s ease; }
+.progress-fill.safe { background: linear-gradient(90deg, #66BB6A, #FFA726); }
+.progress-fill.warning { background: linear-gradient(90deg, #FFA726, #EF5350); }
+.progress-fill.danger { background: #EF5350; }
+.progress-paw { position: absolute; top: -16rpx; transform: translateX(-50%); font-size: 28rpx; transition: left 0.5s ease; }
+.budget-remaining { font-size: var(--font-xs); color: var(--color-text-hint); }

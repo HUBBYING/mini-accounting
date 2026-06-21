@@ -1,0 +1,164 @@
+/* 猫咪对话气泡样式 */
+
+.cat-bubble-wrapper {
+  position: relative;
+  margin: 4rpx 0;
+}
+
+/* 猫耳朵装饰 */
+.cat-ears {
+  position: absolute;
+  top: -16rpx;
+  left: 16rpx;
+  display: flex;
+  gap: 12rpx;
+}
+
+.cat-ear {
+  width: 0;
+  height: 0;
+  border-left: 14rpx solid transparent;
+  border-right: 14rpx solid transparent;
+  border-bottom: 20rpx solid var(--color-bg-card);
+}
+
+.ear-left {
+  transform: rotate(-20deg);
+}
+
+.ear-right {
+  transform: rotate(20deg);
+  margin-left: 4rpx;
+}
+
+/* 气泡主体 */
+.bubble-body {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-lg);
+  max-width: 500rpx;
+  word-break: break-all;
+  box-shadow: var(--shadow-sm);
+}
+
+.bubble-cat {
+  background: var(--color-bg-card);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) var(--radius-lg);
+}
+
+.bubble-user {
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-lg) 0 var(--radius-lg) var(--radius-lg);
+}
+
+.bubble-text {
+  font-size: var(--font-md);
+  line-height: 1.6;
+}
+
+/* 确认卡片 */
+.confirm-card {
+  min-width: 360rpx;
+}
+
+.confirm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+}
+
+.category-tag {
+  display: flex;
+  align-items: center;
+  padding: 4rpx 16rpx;
+  border-radius: 20rpx;
+  font-size: var(--font-sm);
+  color: #fff;
+  font-weight: 500;
+}
+
+.category-icon-sm {
+  width: 28rpx;
+  height: 28rpx;
+  margin-right: 4rpx;
+}
+
+.confirm-date {
+  font-size: var(--font-xs);
+  color: var(--color-text-hint);
+}
+
+.confirm-amount {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: var(--spacing-xs);
+}
+
+.amount-symbol {
+  font-size: var(--font-lg);
+  color: var(--color-text-primary);
+  font-weight: 700;
+  margin-right: 2rpx;
+}
+
+.amount-value {
+  font-size: var(--font-xxl);
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.confirm-detail {
+  font-size: var(--font-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-sm);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+}
+
+.confirm-note {
+  display: block;
+  color: var(--color-text-hint);
+  margin-top: 4rpx;
+}
+
+/* 操作按钮 */
+.confirm-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-sm);
+  font-weight: 500;
+}
+
+.btn-cancel {
+  background: var(--color-divider);
+  color: var(--color-text-hint);
+}
+
+.btn-edit {
+  background: var(--color-secondary-light);
+  color: var(--color-primary);
+}
+
+.btn-confirm {
+  flex: 1;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+  color: #fff;
+}
+
+.confirmed-mark {
+  margin-top: var(--spacing-sm);
+  text-align: center;
+  font-size: var(--font-sm);
+  color: var(--color-success);
+}

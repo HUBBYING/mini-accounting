@@ -1,0 +1,77 @@
+/**
+ * 咪来记账 - 猫咪主题 CSS 变量定义
+ * 全局主题变量，所有页面和组件引用这些变量
+ */
+
+page {
+  /* ===== 主色调 ===== */
+  --color-primary: #FF8C69;
+  --color-primary-dark: #E6735A;
+  --color-primary-light: #FFAB91;
+  --color-secondary: #FFB6C1;
+  --color-secondary-light: #FFE4E1;
+
+  /* ===== 背景色 ===== */
+  --color-bg: #FFF8F5;
+  --color-bg-card: #FFFFFF;
+  --color-bg-input: #FFF0EC;
+
+  /* ===== 文字色 ===== */
+  --color-text-primary: #5D4037;
+  --color-text-secondary: #8D6E63;
+  --color-text-hint: #BCAAA4;
+  --color-text-white: #FFFFFF;
+
+  /* ===== 功能色 ===== */
+  --color-success: #66BB6A;
+  --color-warning: #FFA726;
+  --color-danger: #EF5350;
+  --color-accent: #FFD700;
+  --color-divider: #F0E0D6;
+
+  /* ===== TabBar ===== */
+  --color-tabbar: #C0A0A0;
+  --color-tabbar-active: #FF8C69;
+
+  /* ===== 字体大小 ===== */
+  --font-xs: 20rpx;
+  --font-sm: 24rpx;
+  --font-md: 28rpx;
+  --font-lg: 32rpx;
+  --font-xl: 36rpx;
+  --font-xxl: 44rpx;
+  --font-xxxl: 56rpx;
+
+  /* ===== 间距 ===== */
+  --spacing-xs: 8rpx;
+  --spacing-sm: 16rpx;
+  --spacing-md: 24rpx;
+  --spacing-lg: 32rpx;
+  --spacing-xl: 48rpx;
+  --spacing-xxl: 64rpx;
+
+  /* ===== 圆角 ===== */
+  --radius-sm: 8rpx;
+  --radius-md: 16rpx;
+  --radius-lg: 24rpx;
+  --radius-xl: 32rpx;
+  --radius-round: 50%;
+
+  /* ===== 阴影 ===== */
+  --shadow-sm: 0 2rpx 8rpx rgba(255, 140, 105, 0.1);
+  --shadow-md: 0 4rpx 16rpx rgba(255, 140, 105, 0.15);
+  --shadow-lg: 0 8rpx 32rpx rgba(255, 140, 105, 0.2);
+
+  /* ===== 动画时长 ===== */
+  --duration-fast: 0.15s;
+  --duration-normal: 0.3s;
+  --duration-slow: 0.5s;
+
+  /* ===== 页面基础 ===== */
+  background: var(--color-bg);
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif;
+  font-size: var(--font-md);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  box-sizing: border-box;
+}

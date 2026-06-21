@@ -1,0 +1,6 @@
+<view class="chart-bar-wrap" style="height: {{height}}rpx;">
+  <view class="chart-title">{{title}}</view>
+  <view class="bar-chart-area">
+    <canvas type="2d" id="barCanvas" class="bar-canvas"></canvas>
+  </view>
+</view>

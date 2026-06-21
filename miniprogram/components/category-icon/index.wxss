@@ -1,0 +1,6 @@
+.cat-icon-wrap { display: flex; flex-direction: column; align-items: center; }
+.cat-icon-wrap.sm .cat-icon { width: 36rpx; height: 36rpx; }
+.cat-icon-wrap.md .cat-icon { width: 56rpx; height: 56rpx; }
+.cat-icon-wrap.lg .cat-icon { width: 80rpx; height: 80rpx; }
+.cat-icon-wrap.xl .cat-icon { width: 120rpx; height: 120rpx; }
+.cat-icon-label { font-size: var(--font-xs); color: var(--color-text-secondary); margin-top: 2rpx; }

@@ -1,0 +1,5 @@
+.date-picker { display: flex; align-items: center; justify-content: space-between; padding: var(--spacing-sm) var(--spacing-md); }
+.period-tabs { display: flex; gap: var(--spacing-xs); }
+.period-tab { padding: 6rpx 28rpx; border-radius: 20rpx; font-size: var(--font-sm); color: var(--color-text-secondary); background: var(--color-bg); transition: all var(--duration-fast); }
+.period-tab.active { background: var(--color-primary); color: #fff; font-weight: 500; }
+.period-label { font-size: var(--font-sm); color: var(--color-text-hint); }

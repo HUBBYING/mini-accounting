@@ -1,0 +1,14 @@
+<!-- 饼图组件（简化版canvas绘制） -->
+<view class="chart-pie-wrap" style="height: {{height}}rpx;">
+  <view class="chart-title" wx:if="{{title}}">{{title}}</view>
+  <view class="pie-chart-area">
+    <canvas type="2d" id="pieCanvas" class="pie-canvas" style="width: {{canvasWidth}}px; height: {{canvasHeight}}px;"></canvas>
+  </view>
+  <view wx:if="{{showLegend}}" class="pie-legend">
+    <view wx:for="{{data}}" wx:key="name" class="legend-item">
+      <view class="legend-dot" style="background: {{item.color}};"></view>
+      <text class="legend-name">{{item.name}}</text>
+      <text class="legend-val">{{item.percentage || 0}}%</text>
+    </view>
+  </view>
+</view>

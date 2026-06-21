@@ -1,0 +1,11 @@
+<view class="date-picker">
+  <view class="period-tabs">
+    <view class="period-tab {{currentPeriod === 'day' ? 'active' : ''}}" bindtap="onSelectPeriod" data-period="day"><text>日</text></view>
+    <view class="period-tab {{currentPeriod === 'week' ? 'active' : ''}}" bindtap="onSelectPeriod" data-period="week"><text>周</text></view>
+    <view class="period-tab {{currentPeriod === 'month' ? 'active' : ''}}" bindtap="onSelectPeriod" data-period="month"><text>月</text></view>
+    <view class="period-tab {{currentPeriod === 'year' ? 'active' : ''}}" bindtap="onSelectPeriod" data-period="year"><text>年</text></view>
+  </view>
+  <view class="date-display">
+    <text class="period-label">{{periodLabel}}</text>
+  </view>
+</view>

@@ -1,0 +1,9 @@
+.chart-pie-wrap { padding: var(--spacing-md); background: var(--color-bg-card); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+.chart-title { font-size: var(--font-sm); font-weight: 500; color: var(--color-text-primary); margin-bottom: var(--spacing-sm); }
+.pie-chart-area { display: flex; justify-content: center; }
+.pie-canvas { width: 300rpx; height: 300rpx; }
+.pie-legend { display: flex; flex-wrap: wrap; gap: 12rpx 20rpx; margin-top: var(--spacing-sm); padding-top: var(--spacing-sm); border-top: 1rpx solid var(--color-divider); }
+.legend-item { display: flex; align-items: center; gap: 4rpx; }
+.legend-dot { width: 16rpx; height: 16rpx; border-radius: 50%; }
+.legend-name { font-size: var(--font-xs); color: var(--color-text-secondary); }
+.legend-val { font-size: var(--font-xs); color: var(--color-text-hint); }

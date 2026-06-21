@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "咪来记账",
+  "usingComponents": {
+    "cat-bubble": "/components/cat-bubble/index",
+    "voice-input": "/components/voice-input/index",
+    "cat-loading": "/components/cat-loading/index",
+    "cat-toast": "/components/cat-toast/index",
+    "cat-mascot": "/components/cat-mascot/index"
+  },
+  "disableScroll": false
+}

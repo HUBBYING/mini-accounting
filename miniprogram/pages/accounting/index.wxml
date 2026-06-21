@@ -1,0 +1,90 @@
+<!-- 咪来记账 - 对话式记账页面 -->
+<view class="accounting-page">
+  <!-- 顶部猫咪问候 -->
+  <view class="chat-header">
+    <view class="header-mascot">
+      <cat-mascot expression="happy" size="sm" animated="{{true}}"></cat-mascot>
+    </view>
+    <text class="header-greeting">{{greeting}}</text>
+  </view>
+
+  <!-- 聊天消息列表 -->
+  <scroll-view
+    class="chat-scroll"
+    scroll-y
+    scroll-into-view="{{scrollToId}}"
+    scroll-with-animation
+    enhanced
+    show-scrollbar="{{false}}"
+  >
+    <view class="chat-list">
+      <block wx:for="{{messages}}" wx:key="id">
+        <view id="msg-{{index}}" class="msg-wrapper {{item.type === 'user' ? 'msg-user' : 'msg-cat'}}">
+          <!-- 猫咪消息 -->
+          <view wx:if="{{item.type === 'cat'}}" class="msg-row msg-row-cat">
+            <image class="msg-avatar" src="/images/mascot/happy.png" mode="aspectFill"></image>
+            <view class="msg-content">
+              <cat-bubble
+                content="{{item.content}}"
+                type="cat"
+                parsedData="{{item.parsed}}"
+                status="{{item.status}}"
+                bind:confirm="onConfirmRecord"
+                bind:cancel="onCancelRecord"
+                bind:edit="onEditRecord"
+              ></cat-bubble>
+            </view>
+          </view>
+          <!-- 用户消息 -->
+          <view wx:else class="msg-row msg-row-user">
+            <view class="msg-content">
+              <view class="user-bubble">
+                <text>{{item.content}}</text>
+              </view>
+            </view>
+            <image class="msg-avatar user-avatar" src="{{userAvatar}}" mode="aspectFill"></image>
+          </view>
+        </view>
+      </block>
+
+      <!-- 加载中提示 -->
+      <view wx:if="{{isParsing}}" class="msg-row msg-row-cat">
+        <image class="msg-avatar" src="/images/mascot/thinking.png" mode="aspectFill"></image>
+        <cat-loading text="喵~正在识别中..." type="paw"></cat-loading>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 底部输入区 -->
+  <view class="chat-input-area safe-area-bottom">
+    <view class="input-wrapper">
+      <voice-input
+        disabled="{{isParsing}}"
+        bind:recordStart="onVoiceStart"
+        bind:recordEnd="onVoiceEnd"
+        bind:recordError="onVoiceError"
+      ></voice-input>
+      <input
+        class="text-input"
+        placeholder="说说今天花了什么钱喵~"
+        value="{{inputText}}"
+        bindinput="onInputChange"
+        bindconfirm="onSendText"
+        confirm-type="send"
+        adjust-position="{{true}}"
+        disabled="{{isParsing}}"
+      />
+      <view class="send-btn {{inputText ? 'active' : ''}}" bindtap="onSendText">
+        <text>发送</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Toast 提示 -->
+  <cat-toast
+    show="{{toastShow}}"
+    message="{{toastMessage}}"
+    type="{{toastType}}"
+    bind:close="onToastClose"
+  ></cat-toast>
+</view>

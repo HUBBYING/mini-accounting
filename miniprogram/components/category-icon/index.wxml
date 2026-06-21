@@ -1,0 +1,4 @@
+<view class="cat-icon-wrap {{size}}">
+  <image class="cat-icon" src="/images/categories/{{iconName || 'other'}}.png" mode="aspectFit"></image>
+  <text wx:if="{{showLabel}}" class="cat-icon-label">{{label}}</text>
+</view>

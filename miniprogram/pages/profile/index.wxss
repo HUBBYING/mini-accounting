@@ -1,0 +1,20 @@
+.profile-page { background: var(--color-bg); min-height: 100vh; padding-bottom: var(--spacing-xxl); }
+.profile-header { position: relative; text-align: center; padding: var(--spacing-xl) var(--spacing-md) var(--spacing-md); }
+.profile-bg { position: absolute; top: 0; left: 0; right: 0; height: 220rpx; background: linear-gradient(180deg, var(--color-primary), var(--color-primary-light)); border-radius: 0 0 60rpx 60rpx; }
+.avatar-wrap { position: relative; display: inline-block; z-index: 1; }
+.profile-avatar { width: 140rpx; height: 140rpx; border-radius: 50%; border: 4rpx solid #fff; box-shadow: var(--shadow-md); }
+.avatar-badge { position: absolute; bottom: -4rpx; right: -4rpx; font-size: 40rpx; }
+.profile-name { display: block; margin-top: var(--spacing-sm); font-size: var(--font-xl); font-weight: 600; color: var(--color-text-primary); position: relative; z-index: 1; }
+.level-tag { display: inline-block; margin-top: var(--spacing-xs); padding: 4rpx 20rpx; background: var(--color-accent); border-radius: 20rpx; font-size: var(--font-sm); color: #fff; font-weight: 500; }
+.login-btn { margin-top: var(--spacing-sm); padding: var(--spacing-sm) var(--spacing-lg); background: #fff; border-radius: var(--radius-xl); display: inline-block; font-size: var(--font-md); color: var(--color-primary); font-weight: 500; box-shadow: var(--shadow-sm); }
+.level-progress-bar { height: 8rpx; border-radius: 4rpx; background: var(--color-divider); margin: var(--spacing-sm) auto 0; max-width: 400rpx; overflow: hidden; }
+.lp-fill { height: 100%; background: var(--color-accent); border-radius: 4rpx; transition: width 0.5s ease; }
+.level-next { display: block; font-size: var(--font-xs); color: var(--color-text-hint); margin-top: 6rpx; }
+.menu-group { margin: var(--spacing-md); background: var(--color-bg-card); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+.menu-item { display: flex; align-items: center; justify-content: space-between; padding: var(--spacing-md); border-bottom: 1rpx solid var(--color-divider); }
+.menu-item:last-child { border-bottom: none; }
+.menu-left { display: flex; align-items: center; gap: var(--spacing-sm); }
+.menu-icon { font-size: var(--font-lg); }
+.menu-arrow { font-size: var(--font-xxl); color: var(--color-text-hint); }
+.footer-mascot { display: flex; flex-direction: column; align-items: center; padding: var(--spacing-xl) 0; }
+.footer-text { font-size: var(--font-sm); color: var(--color-text-hint); margin-top: var(--spacing-sm); }

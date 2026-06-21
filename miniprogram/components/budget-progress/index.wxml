@@ -1,0 +1,14 @@
+<view class="budget-progress-wrap">
+  <view class="budget-header flex-between">
+    <text class="budget-label">🐱 本月预算</text>
+    <text class="budget-amount">¥{{spent}} / ¥{{budget}}</text>
+  </view>
+  <view class="progress-track">
+    <view class="progress-fill {{percent > 80 ? 'danger' : percent > 50 ? 'warning' : 'safe'}}" style="width: {{percent}}%;">
+    </view>
+    <view wx:if="{{showPaw}}" class="progress-paw {{pawAnimating ? 'paw-bounce' : ''}}" style="left: {{pawLeft}}%;">
+      <text>🐾</text>
+    </view>
+  </view>
+  <text class="budget-remaining">还剩 ¥{{remaining}}，日均可用 ¥{{dailyAvg}}</text>
+</view>

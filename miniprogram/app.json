@@ -1,0 +1,59 @@
+{
+  "pages": [
+    "pages/accounting/index",
+    "pages/statistics/index",
+    "pages/records/index",
+    "pages/profile/index",
+    "pages/record-detail/index",
+    "pages/settings/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#FF8C69",
+    "navigationBarTitleText": "咪来记账",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#FFF8F5"
+  },
+  "tabBar": {
+    "color": "#C0A0A0",
+    "selectedColor": "#FF8C69",
+    "backgroundColor": "#FFF8F5",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/accounting/index",
+        "text": "记账",
+        "iconPath": "images/tabbar/accounting.png",
+        "selectedIconPath": "images/tabbar/accounting-active.png"
+      },
+      {
+        "pagePath": "pages/statistics/index",
+        "text": "统计",
+        "iconPath": "images/tabbar/statistics.png",
+        "selectedIconPath": "images/tabbar/statistics-active.png"
+      },
+      {
+        "pagePath": "pages/records/index",
+        "text": "流水",
+        "iconPath": "images/tabbar/records.png",
+        "selectedIconPath": "images/tabbar/records-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "images/tabbar/profile.png",
+        "selectedIconPath": "images/tabbar/profile-active.png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.record": {
+      "desc": "用于语音记账功能，需要访问您的麦克风"
+    }
+  },
+  "requiredBackgroundModes": ["audio"],
+  "usingComponents": {},
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

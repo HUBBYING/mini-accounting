@@ -1,0 +1,44 @@
+<!-- 设置页面 -->
+<view class="settings-page">
+  <view class="settings-group">
+    <view class="group-title">💰 预算设置</view>
+    <view class="setting-item">
+      <text class="setting-label">月度预算</text>
+      <view class="setting-control">
+        <input class="budget-input" type="digit" placeholder="0" value="{{monthlyBudget}}" bindinput="onBudgetInput" bindblur="onBudgetSave"/>
+        <text class="input-suffix">元</text>
+      </view>
+    </view>
+    <view class="setting-item">
+      <text class="setting-label">超支提醒</text>
+      <switch checked="{{reminderEnabled}}" bindchange="onReminderToggle" color="#FF8C69"/>
+    </view>
+    <view wx:if="{{reminderEnabled}}" class="setting-item">
+      <text class="setting-label">提醒阈值</text>
+      <view class="threshold-row">
+        <slider min="50" max="100" step="5" value="{{reminderThreshold}}" bindchange="onThresholdChange" activeColor="#FF8C69" block-size="18" show-value style="width: 300rpx;"/>
+        <text class="threshold-text">{{reminderThreshold}}%</text>
+      </view>
+    </view>
+  </view>
+  <view class="settings-group">
+    <view class="group-title">🎨 主题颜色</view>
+    <view class="theme-options">
+      <view class="theme-option {{themeColor === 'warm-orange' ? 'active' : ''}}" bindtap="onThemeChange" data-theme="warm-orange">
+        <view class="theme-dot warm-orange"></view><text>暖橘猫咪</text>
+      </view>
+      <view class="theme-option {{themeColor === 'pink' ? 'active' : ''}}" bindtap="onThemeChange" data-theme="pink">
+        <view class="theme-dot pink"></view><text>粉色猫爪</text>
+      </view>
+      <view class="theme-option {{themeColor === 'lavender' ? 'active' : ''}}" bindtap="onThemeChange" data-theme="lavender">
+        <view class="theme-dot lavender"></view><text>薰衣草猫</text>
+      </view>
+    </view>
+  </view>
+  <view class="settings-group">
+    <view class="group-title">📁 数据管理</view>
+    <view class="setting-item" bindtap="onExport"><text class="setting-label">导出记录</text><text class="setting-arrow">›</text></view>
+    <view class="setting-item" bindtap="onImport"><text class="setting-label">导入记录</text><text class="setting-arrow">›</text></view>
+    <view class="setting-item" bindtap="onClearCache"><text class="setting-label">清除缓存</text><text class="setting-hint">{{cacheSize}}</text></view>
+  </view>
+</view>
